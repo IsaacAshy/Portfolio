@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Isaac Ashworth – UI/UX Designer</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=DM+Sans:wght@400;500&display=swap">
+  <style>
+      :root{--bg:#f7f8fa;--card:#fff;--ink:#14181f;--mute:#586070;--line:#dde1e7;--acc:#2a4fc4;--on-acc:#fff;
+          box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+      @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1319;--card:#171c24;--ink:#eef1f5;--mute:#a1abb9;--line:#272e39;--acc:#8fa8ff;--on-acc:#0f1319}}
+      html{scroll-padding-top:env(safe-area-inset-top,0px)}
+      *{box-sizing:border-box}
+      body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "DM Sans",system-ui,sans-serif}
+      h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+      a{color:var(--acc)}
+      :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+      .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+      header{padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
+      header b{font:600 20px Fraunces,serif}
+      header nav{display:flex;gap:22px;font-size:15px}
+      header nav a{color:var(--mute);text-decoration:none}
+      .intro{padding:64px 0 48px;max-width:720px}
+      .intro h1{font-size:clamp(38px,6vw,64px);margin-bottom:20px}
+      .intro p{color:var(--mute);font-size:18px;margin:0 0 14px;max-width:60ch}
+      .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+      .btn{display:inline-block;background:var(--acc);color:var(--on-acc);padding:13px 24px;text-decoration:none;border-radius:6px;font-weight:500}
+      .btn.alt{background:none;color:var(--ink);border:1px solid var(--line)}
+      h2{font-size:clamp(28px,3.4vw,38px);margin:56px 0 24px}
+      .feature{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+      .feature h3{font-size:28px;margin-bottom:10px}
+      .feature p{color:var(--mute);margin:0 0 16px}
+      .thumb{background:linear-gradient(135deg,#dce4df,#eef1f4);aspect-ratio:4/3;border-radius:6px;display:flex;align-items:center;justify-content:center}
+      .thumb svg{width:34%}
+      .case{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px;margin-bottom:18px}
+      .case h3{font-size:24px;margin-bottom:6px}
+      .case .sum{color:var(--mute);margin:0 0 16px}
+      dl{margin:0;display:grid;grid-template-columns:130px 1fr;gap:10px 18px}
+      dt{font-weight:500}
+      dd{margin:0;color:var(--mute)}
+      .ph{background:#fff3a3;color:#222;padding:1px 6px;border-radius:3px}
+      .links{margin-top:16px;display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+      .about{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+      .about p{margin:0 0 12px;color:var(--mute)}
+      .about ul{margin:0;padding-left:18px;color:var(--mute)}
+      footer{border-top:1px solid var(--line);margin-top:64px;padding:32px 0 48px;color:var(--mute);font-size:15px}
+      @media (max-width:760px){
+          .feature,.about{grid-template-columns:1fr}
+          dl{grid-template-columns:1fr;gap:2px}
+          dd{margin-bottom:10px}
+          header nav{gap:14px}
+      }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header><b>Isaac Ashworth</b><nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+
+  <section class="intro">
+    <h1>UI/UX designer for Shopify and e-commerce</h1>
+    <p>I design clear, modern store experiences with conversion in mind: product pages, collection pages, carts and test variations, built in Figma and handed over cleanly.</p>
+    <p>First Class BSc Computer Science graduate with React and JavaScript experience and a commercial background in accountancy.</p>
+    <div class="cta"><a class="btn" href="#work">See my work</a><a class="btn alt" href="#contact">Get in touch</a></div>
+  </section>
+
+  <section id="work">
+    <h2>Featured project</h2>
+    <div class="feature">
+      <div class="thumb" aria-hidden="true"><svg viewBox="0 0 200 200" fill="none" stroke="#9a7440" stroke-width="5"><circle cx="85" cy="110" r="44"/><circle cx="125" cy="100" r="44"/></svg></div>
+      <div>
+        <h3>Halden: concept jewellery storefront</h3>
+        <p>A self-initiated Shopify-style store for a stackable jewellery brand. It focuses on bundles, a free-delivery progress bar, trust signals and a mobile sticky add-to-cart.</p>
+        <div class="cta" style="margin-top:0"><a class="btn" href="https://claude.ai/artifact/QSCBhfVgn1obrz3q4VHeUf">View live concept</a><a class="btn alt" href="https://claude.ai/artifact/QSCBhfVgn1obrz3q4VHeUf#product">View product page</a></div>
+      </div>
+    </div>
+
+    <h2>Case studies</h2>
+
+    <article class="case">
+      <h3>1. Makeup brand: two visual directions</h3>
+      <p class="sum">One e-commerce brief explored as two complete directions, “Soft editorial” and “Bubble glass”, so the choice between them can be made side by side.</p>
+      <dl>
+        <dt>Problem</dt><dd>A beauty brand needs a look that feels distinctive without making products harder to find or buy.</dd>
+        <dt>Approach</dt><dd>Designed the same three key screens in both directions (home, collection with mega menu, bag with checkout upsells) so the only variable is the visual language.</dd>
+        <dt>Deliverables</dt><dd>Six desktop frames, two per direction, covering home, collection and bag.</dd>
+        <dt>What to measure</dt><dd>Click-through from home to collection, collection-to-product click-through and add-to-cart rate.</dd>
+      </dl>
+      <div class="links"><a href="https://www.figma.com/design/gxrdKwwDZ7SUivqoX0WSbN/UX-Makeup-Brand?node-id=6-33" target="_blank" rel="noopener">Soft editorial home</a><a href="https://www.figma.com/design/gxrdKwwDZ7SUivqoX0WSbN/UX-Makeup-Brand?node-id=6-51" target="_blank" rel="noopener">Bubble glass home</a><a href="https://www.figma.com/design/gxrdKwwDZ7SUivqoX0WSbN/UX-Makeup-Brand" target="_blank" rel="noopener">Open full Figma file</a></div>
+    </article>
+
+    <article class="case">
+      <h3>2. Makeup brand: collection, mega menu and bag upsells</h3>
+      <p class="sum">Navigation, filtering and basket-value design for a growing catalogue.</p>
+      <dl>
+        <dt>Problem</dt><dd>Shoppers should reach the type of product they want quickly, and the bag should encourage a slightly bigger order without feeling pushy.</dd>
+        <dt>Approach</dt><dd>A mega menu on the collection page, and a bag screen with checkout upsells, each explored in both directions.</dd>
+        <dt>Deliverables</dt><dd>Collection and mega menu frames, bag and checkout upsell frames.</dd>
+        <dt>What to measure</dt><dd>Navigation clicks, average order value and cart-to-checkout rate.</dd>
+      </dl>
+      <div class="links"><a href="https://www.figma.com/design/gxrdKwwDZ7SUivqoX0WSbN/UX-Makeup-Brand?node-id=6-42" target="_blank" rel="noopener">Collection + mega menu</a><a href="https://www.figma.com/design/gxrdKwwDZ7SUivqoX0WSbN/UX-Makeup-Brand?node-id=6-48" target="_blank" rel="noopener">Bag + upsells</a></div>
+    </article>
+
+    <article class="case">
+      <h3>3. Makeup brand: design system</h3>
+      <p class="sum">Foundations and components that both directions are built from.</p>
+      <dl>
+        <dt>Problem</dt><dd>Agency work passes between designers, CRO specialists and developers, so files must stay clear after handover.</dd>
+        <dt>Approach</dt><dd>One page documenting foundations and components, so a new person can build or extend a screen without guessing.</dd>
+        <dt>Deliverables</dt><dd>A foundations and components frame covering styles and reusable pieces.</dd>
+        <dt>What to measure</dt><dd>Time for a new person to build a page from the file, and the number of one-off styles left in it.</dd>
+      </dl>
+      <div class="links"><a href="https://www.figma.com/design/gxrdKwwDZ7SUivqoX0WSbN/UX-Makeup-Brand?node-id=6-69" target="_blank" rel="noopener">Design system frame</a></div>
+    </article>
+
+    <article class="case">
+      <h3>4. Mercer: men’s fragrance homepage</h3>
+      <p class="sum">A concept homepage for a New York apothecary-style fragrance brand.</p>
+      <dl>
+        <dt>Problem</dt><dd>Fragrance is bought without being smelled, so the page has to build confidence through content and clear structure.</dd>
+        <dt>Approach</dt><dd>An apothecary-inspired visual identity with a clear path from the homepage into the range.</dd>
+        <dt>Deliverables</dt><dd>Full-length desktop homepage frame.</dd>
+        <dt>What to measure</dt><dd>Click-through to product pages and scroll depth.</dd>
+      </dl>
+      <div class="links"><a href="https://www.figma.com/design/rXfgGVtuUNsIWXHCkjbAGj/UX-Mens-fragrance-brand?node-id=2-2" target="_blank" rel="noopener">Open homepage in Figma</a></div>
+    </article>
+
+    <article class="case">
+      <h3>5. Mercer: product page A/B test pack</h3>
+      <p class="sum">A control and two variants for the product page, each with a hypothesis.</p>
+      <dl>
+        <dt>Control</dt><dd>The standard product page, used as the baseline.</dd>
+        <dt>Variant A</dt><dd>Sticky add-to-cart. Hypothesis: keeping the buy button in view as people read raises add-to-cart rate, especially on long pages.</dd>
+        <dt>Variant B</dt><dd>Reviews near the title. Hypothesis: showing social proof early raises confidence and add-to-cart rate.</dd>
+        <dt>What to measure</dt><dd>Add-to-cart rate, conversion rate and average order value.</dd>
+      </dl>
+      <div class="links"><a href="https://www.figma.com/design/rXfgGVtuUNsIWXHCkjbAGj/UX-Mens-fragrance-brand?node-id=6-3" target="_blank" rel="noopener">Control</a><a href="https://www.figma.com/design/rXfgGVtuUNsIWXHCkjbAGj/UX-Mens-fragrance-brand?node-id=6-8" target="_blank" rel="noopener">Variant A</a><a href="https://www.figma.com/design/rXfgGVtuUNsIWXHCkjbAGj/UX-Mens-fragrance-brand?node-id=6-13" target="_blank" rel="noopener">Variant B</a></div>
+    </article>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="about">
+      <div>
+        <p>I’m a Computer Science graduate (First Class Honours, University of Lincoln) who has used Figma on numerous UX projects. I currently work as an integrations team leader in the live events industry, but I do have previous experience in IT and Software roles.</p>
+        <p>Before that I worked in an accountancy practice and completed the ICAEW CFAB qualification, which taught me how businesses make and measure money. I bring that into design decisions.</p>
+      </div>
+      <ul>
+        <li>Figma, prototyping and design systems</li>
+        <li>Wireframes, UI design and responsive layouts</li>
+        <li>Conversion-focused layouts for product, collection and cart pages</li>
+        <li>React, JavaScript, HTML and CSS</li>
+        <li>Based in the UK, available for fully remote work</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p><b>Get in touch</b></p>
+    <p><a href ="mailto:you@example.com">isaacashworth2001@gmail.com</a> · 07883 875717 · <a href="https://www.linkedin.com/in/isaac-ashworth-413b872a6/" target="_blank" rel="noopener">LinkedIn</a></p>
+  </footer>
+</div>
+</body>
+</html>
